@@ -1,0 +1,13 @@
+# Version updates, as one pull request a month, and no release younger than
+# 7 days. Security updates are a repository setting and come at once.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      github-actions:
+        patterns: ["*"]
